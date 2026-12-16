@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T03:40:35.151090+00:00",
+  "fetchedAt": "2026-12-16T14:55:33.725320+00:00",
   "leagueId": "nkgdrcl4mi3kzyk6",
   "leagueName": "Grapefruit League MiLB Draft",
   "draftStatus": "pending",
@@ -10,7 +10,7 @@
     "error": {
       "onScreen": false,
       "code": "WARNING",
-      "message": "This API requires an API key. Contact Fantrax support to request access."
+      "message": "This API requires an API key. Request one at https://www.fantrax.com/developer"
     }
   }
 }
